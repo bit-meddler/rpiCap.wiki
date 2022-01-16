@@ -1,3 +1,8 @@
-Welcome to the rpiCap wiki!
+# Welcome to the rpiCap wiki!
 
-The hardware blog is on [Hackaday](https://hackaday.io/project/12527-pimocap/log/181951-back-from-the-dead)
+* [[Background]]
+* [[Conceptual Architecture of an Optical MoCap System]]
+* [[Computer Vision]] for MoCap
+* [[Camera Syncronization]]
+* [[Future Ideas]]
+
